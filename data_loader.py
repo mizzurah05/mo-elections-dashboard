@@ -73,7 +73,7 @@ def filter_races_by_chamber(valid_races: list[str], chamber: str) -> list[str]:
             if r.upper() in ["U.S. SENATOR", "STATE AUDITOR"] or r.upper().startswith("U.S. REPRESENTATIVE")
         ]
     elif chamber == "State House (HD)":
-        races = [r for r in valid_races if 'STATE REPRESENTATIVE' in r.upper() or 'HOUSE' in r.upper()]
+        races = [r for r in valid_races if 'STATE REPRESENTATIVE' in r.upper() or 'STATE REP' in r.upper() or 'HOUSE' in r.upper()]
     elif chamber == "State Senate (SD)":
         races = [r for r in valid_races if 'STATE SENAT' in r.upper()]
     else:
